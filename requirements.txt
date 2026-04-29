@@ -1,0 +1,5 @@
+# This repository does not use Python dependencies.
+# It is a Node.js project with separate client and server packages.
+# Install dependencies with:
+#   cd client && npm install
+#   cd server && npm install
